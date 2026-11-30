@@ -1,0 +1,10 @@
+{
+  "produits": [
+    {"nom": "Téléphone", "prix": 900, "image": "telephone"},
+    {"nom": "Casque Bluetooth", "prix": 120, "image": "casque"},
+    {"nom": "Montre connectée", "prix": 250, "image": "montre"},
+    {"nom": "Chargeur USB", "prix": 30, "image": "chargeur"},
+    {"nom": "Accessoires", "prix": 20, "image": "accessoires"},
+    {"nom": "Cosmétiques", "prix": 50, "image": "cosmetiques"}
+  ]
+}
